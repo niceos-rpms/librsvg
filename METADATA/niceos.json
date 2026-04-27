@@ -1,0 +1,126 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:librsvg:librsvg:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "rst2man",
+      "cargo",
+      "cargo-c >= 0.9.19",
+      "gcc",
+      "gi-docgen",
+      "meson >= 1.2.0",
+      "ninja-build",
+      "pkgconfig",
+      "pkgconfig(cairo) >= 1.18.0",
+      "pkgconfig(cairo-gobject) >= 1.18.0",
+      "pkgconfig(cairo-png) >= 1.18.0",
+      "pkgconfig(fontconfig)",
+      "pkgconfig(freetype2)",
+      "pkgconfig(gdk-pixbuf-2.0)",
+      "pkgconfig(gio-2.0)",
+      "pkgconfig(gio-unix-2.0)",
+      "pkgconfig(glib-2.0)",
+      "pkgconfig(libxml-2.0)",
+      "pkgconfig(pangocairo)",
+      "pkgconfig(pangoft2)",
+      "rust",
+      "vala"
+    ],
+    "Provides": [
+      "librsvg2 = 2.61.0-1",
+      "librsvg2-devel = 2.61.0-1",
+      "librsvg2-tools = 2.61.0-1"
+    ],
+    "Requires": [
+      "cairo(x86-64) >= 1.18.0",
+      "cairo-gobject(x86-64) >= 1.18.0",
+      "librsvg(x86-64) = 2.61.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/librsvg@2.61.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ba0fe1026b34d46325a8cf9787cf3fc341cde7dd6eb47fed2411010d9ec260a6",
+  "metadata_format": 2,
+  "package_dir": "librsvg",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/librsvg.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "librsvg-2.61.0.tar.xz",
+        "gost12": "3814f0a19a1683aa238600c5b1afef1680a47e2b0836b5b8d6014191e4cf9c0f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "librsvg-2.61.0.tar.xz",
+        "remote_url": "https://download.gnome.org/sources/librsvg/2.61/librsvg-2.61.0.tar.xz",
+        "sha256": "dbd0db40a1179a382fbb8cc930837671b973d722ba106a3dee2aad0fd858e2c4",
+        "size": 6757040,
+        "token": "https://download.gnome.org/sources/librsvg/2.61/librsvg-2.61.0.tar.xz",
+        "wanted": "librsvg-2.61.0.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.61.0-1",
+    "gost12": "104b0ab85a77c2083d6d838a5f5151e703e828db217dd60b2a2a3e5a53e2a67e",
+    "license": "LGPL-2.1-or-later AND Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)",
+    "name_tag": "librsvg",
+    "preprocessed_sha256": "6eef58301232b0fbcca423dae4168a46bb9f1f532b47b3899f31a56ef9c1ee32",
+    "release": "1",
+    "sha256": "7bdf7995fc06629b31fedf17b4080767bf8c98a7733b2eaa237cb1e8a4a4960f",
+    "summary": "An SVG library based on cairo",
+    "url": "https://wiki.gnome.org/Projects/LibRsvg",
+    "version": "2.61.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.gnome.org",
+      "wiki.gnome.org"
+    ]
+  }
+}

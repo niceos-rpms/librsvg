@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://wiki.gnome.org/Projects/LibRsvg"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)"
+          }
+        }
+      ],
+      "name": "librsvg",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "librsvg"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.61.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7bdf7995fc06629b31fedf17b4080767bf8c98a7733b2eaa237cb1e8a4a4960f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ba0fe1026b34d46325a8cf9787cf3fc341cde7dd6eb47fed2411010d9ec260a6"
+        }
+      ],
+      "purl": "pkg:rpm/librsvg@2.61.0-1",
+      "type": "library",
+      "version": "2.61.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dbd0db40a1179a382fbb8cc930837671b973d722ba106a3dee2aad0fd858e2c4"
+        }
+      ],
+      "name": "librsvg-2.61.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.gnome.org/sources/librsvg/2.61/librsvg-2.61.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "librsvg-2.61.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://wiki.gnome.org/Projects/LibRsvg"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)"
+          }
+        }
+      ],
+      "name": "librsvg",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "librsvg"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.61.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7bdf7995fc06629b31fedf17b4080767bf8c98a7733b2eaa237cb1e8a4a4960f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ba0fe1026b34d46325a8cf9787cf3fc341cde7dd6eb47fed2411010d9ec260a6"
+        }
+      ],
+      "purl": "pkg:rpm/librsvg@2.61.0-1",
+      "type": "library",
+      "version": "2.61.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
